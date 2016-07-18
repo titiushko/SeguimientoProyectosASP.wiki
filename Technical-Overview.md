@@ -25,8 +25,8 @@ Responds to events (typically user actions) and invokes requests to the 'model' 
 ![ASP .NET MVC.svg](http://titiushko.github.io/SeguimientoProyectosASP/images/ASP .NET MVC.svg)
 
 # 5. DATABASE
-# 5.1. SCHEME
+## 5.1. SCHEME
  ![ContractStandards.jpg](http://titiushko.github.io/SeguimientoProyectosASP/images/ContractStandards.jpg)
 
-# 5.2. DATA DICTIONARY
+## 5.2. DATA DICTIONARY
 [View the data dictionary](http://titiushko.github.io/SeguimientoProyectosASP/resources/Data Dictionary.html)
