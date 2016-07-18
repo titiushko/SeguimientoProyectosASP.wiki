@@ -26,7 +26,7 @@ Responds to events (typically user actions) and invokes requests to the 'model' 
 
 # 5. DATABASE
 ## 5.1. SCHEME
- ![ContractStandards.jpg](http://titiushko.github.io/SeguimientoProyectosASP/images/ContractStandards.jpg)
+![ContractStandards.jpg](http://titiushko.github.io/SeguimientoProyectosASP/images/ContractStandards.jpg)
 
 ## 5.2. DATA DICTIONARY
 [View the data dictionary](http://titiushko.github.io/SeguimientoProyectosASP/resources/Data Dictionary.html)
