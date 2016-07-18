@@ -23,3 +23,10 @@ Presents the 'model' (information and business logic) in a suitable format to in
 Responds to events (typically user actions) and invokes requests to the 'model' when a request for information is made (for example, edit a document or record in a database). You can also send commands to your 'view' associated if a change is required in the way it is presented as a 'model' (eg, displacement or scroll through a document or different records in a database), so you could say that the 'controller' is the intermediary between the 'view' and 'model'.
 
 ![ASP .NET MVC.svg](http://titiushko.github.io/SeguimientoProyectosASP/images/ASP .NET MVC.svg)
+
+# 5. DATABASE
+# 5.1. SCHEME
+ ![ContractStandards.jpg](http://titiushko.github.io/SeguimientoProyectosASP/images/ContractStandards.jpg)
+
+# 5.2. DATA DICTIONARY
+[View the data dictionary](http://titiushko.github.io/SeguimientoProyectosASP/resources/Data Dictionary.html)
