@@ -21,3 +21,5 @@ Presents the 'model' (information and business logic) in a suitable format to in
 
 ## 4.3. LAYER CONTROLLER
 Responds to events (typically user actions) and invokes requests to the 'model' when a request for information is made (for example, edit a document or record in a database). You can also send commands to your 'view' associated if a change is required in the way it is presented as a 'model' (eg, displacement or scroll through a document or different records in a database), so you could say that the 'controller' is the intermediary between the 'view' and 'model'.
+
+![ASP .NET MVC.svg](http://titiushko.github.io/SeguimientoProyectosASP/images/ASP .NET MVC.svg)
