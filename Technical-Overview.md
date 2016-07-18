@@ -1,0 +1,3 @@
+# Overview
+ContractStandards consists of Checklists, Contracts and Clauses, along with several modules company. ContractStandards is based on technology platforms flexible and can be implemented independently.
+The purpose of this paper is to discuss the architectural specifications and technical requirements of ContractStandards. It is not intended that the features and functions of software detail, except what collaterally refers to the technical requirements and architecture description. This document is intended primarily for use by IT professionals who seek to understand the technical and construction solution ContractStandards program requirements.
